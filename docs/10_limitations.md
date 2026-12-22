@@ -13,6 +13,6 @@
 - No synchronized camera, IMU, force sensing or full dynamic model in this physical project.
 - Two supported videos are included, without timestamp alignment to the logs; they do not establish loaded motion or quantified synchronization.
 - Archived tests do not all have independent proof of support; some later trials were unsupported according to the operator. Run-specific physical conditions are not known beyond user-reported representative supported tests.
-- No historic Git commit identity: source as supplied, not a complete development-history reconstruction.
+- Git history preserves the published baseline; source revisions are not individually matched to earlier hardware-run logs.
 
 A future, separate simulation project could study full kinematics, inverse kinematics, body stability, foot paths, dynamics, contact and closed-loop/RL control. Simulation outcomes must not be presented as validation of this physical prototype. A future loaded hardware design would require a separately qualified mechanical/electrical/control system, not just faster motion. The present user intends to reuse the actuators in SO-101 arms; this project can be archived without further hardware trials.

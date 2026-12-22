@@ -1,6 +1,6 @@
 # Experimental diagonal gait rehearsal
 
-This extension uses the V4 motion engine. The final user source also changes paired posture grouping to diagonal correspondences: (1,10), (2,11), (3,12), (4,7), (5,8), (6,9). These groups move corresponding single joints; the diagonal gait CLI separately merges two hip/knee joints per leg. Thermal and firmware limits remain unchanged.
+This extension uses the V4 motion engine. The released controller also uses paired posture grouping to diagonal correspondences: (1,10), (2,11), (3,12), (4,7), (5,8), (6,9). These groups move corresponding single joints; the diagonal gait CLI separately merges two hip/knee joints per leg. Thermal and firmware limits remain unchanged.
 
 ## Grouping
 
@@ -9,9 +9,9 @@ This extension uses the V4 motion engine. The final user source also changes pai
 
 `lift` merges corresponding flex and return waypoints; `sagittal` also merges the existing sagittal A/B and center waypoints. The existing engine arms each complete group, dispatches all goal writes, then polls the group before releasing torque. The HAA targets stay neutral. Stationary joints are excluded from active motion, so sagittal phases may move just two HFE joints. Recovery to stand is intentionally sequential. Native goal writes are serial, not atomically simultaneous.
 
-## Install / preview
+## Offline preview
 
-The add-on is already included. Activate the existing virtual environment.
+The diagonal-motion implementation is included in the repository. Activate the existing virtual environment.
 
 ```bash
 python commissioning/diagonal_gait.py lift --pair all --amplitude 1 --speed 3
@@ -31,6 +31,6 @@ Conditional syntax for a future independently qualified supported hardware sessi
 ## Verification
 
 - 324 combinations of offline plan checks (2 actions, 3 pair selections, 3 amplitudes, 3 cycle counts, 6 profiles).
-- Six new tests pass, including exact diagonal groups, four concurrently energized simulated actuators with a maximum of two per simulated branch, return to stand, interrupted recovery and thermal fault release.
+- Six diagonal-motion tests pass, including exact diagonal groups, four concurrently energized simulated actuators with a maximum of two per simulated branch, return to stand, interrupted recovery and thermal fault release.
 - The 13 existing V4 motion tests pass unchanged.
 - Final review: all 97 offline tests passed. A hardware log records four native goals for FL+RR and then an ID 3 temperature-50 abort, followed by torque-off verification. See [raw compressed log](../evidence/telemetry/diagonal_lift_all_20261222T030625_669739Z.jsonl.gz). The [video](../media/videos/diagonal_pair_motion.mp4) shows supported diagonal articulation but cannot be matched to that run. No calibrated foot trajectory, full fault-free diagonal hardware cycle or quantitative synchronization measurement is established.

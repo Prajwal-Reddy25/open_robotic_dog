@@ -1,6 +1,6 @@
 # 11 — Project closure and portfolio wording
 
-**Proposed release:** hardware integration and supported joint-space motion prototype, December 2026. **Status:** scope-limited closure with open risks, not full quadruped locomotion validation.
+**Published release:** [v1.0.0 — Quadruped Hardware Integration](https://github.com/Prajwal-Reddy25/open_robotic_dog/releases/tag/v1.0.0), December 2026. **Status:** scope-limited closure with open risks, not full quadruped locomotion validation.
 
 ## Delivered
 
@@ -11,7 +11,7 @@
 - Requirements, architecture, verification and traceability documentation organized around the V-model.
 - Failure and limitations recorded; two supported demonstration recordings included. No separate simulation assets included.
 
-## CV-ready entry
+## Portfolio summary
 
 **12-DOF Quadruped Hardware Integration & Motion Control | Python, serial-bus servos**
 
@@ -21,8 +21,8 @@
 
 Short version: “Integrated a 12-DOF quadruped actuator system; implemented wrap-aware commissioning and coordinated native-profile joint control with telemetry-driven verification.”
 
-Do not write “autonomous quadruped”, “stable walking”, “successful sitting”, “safe under load” or “V4 full gait verified.” The assembly uses an existing mechanical design; credit the upstream project.
+Autonomous locomotion, stable walking, sitting, loaded safety and complete V4 gait validation are outside the demonstrated scope. The assembly uses the credited upstream mechanical design.
 
-## Publishing
+## Published repository
 
-Review [attribution and publication checklist](../ATTRIBUTION.md). Do not publish unverified third-party license claims. Preserve the existing local Git history, commit the diagonal-motion feature and final evidence, merge into the release branch, and push to the intended GitHub repository after review. No remote creation or push has been performed by the packager.
+The [public repository](https://github.com/Prajwal-Reddy25/open_robotic_dog) contains the final controller, calibration records, raw telemetry, software tests and both supported demonstration videos. See [design attribution and licensing](../ATTRIBUTION.md) and the [publication review](PUBLICATION_REVIEW.md). The original hardware scope is closed; subsequent changes to documentation do not constitute new hardware validation.

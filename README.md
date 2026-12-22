@@ -4,9 +4,9 @@
 
 A physical four-legged robot with twelve ST3215 serial-bus servos. This project investigates the integration, calibration, feedback, motion control and verification of a low-cost quadruped actuator system. It deliberately stops short of load-bearing locomotion.
 
-**Mechanical design credit:** [garciamathias/OpenRoboticDog](https://github.com/garciamathias/OpenRoboticDog) (confirm this is the exact source of the printed parts before publishing). The builder 3D-printed and assembled the unmodified upstream mechanical design. This repository contributes hardware integration, commissioning, Python control, telemetry analysis and engineering verification, not new CAD. See [ATTRIBUTION.md](ATTRIBUTION.md).
+**Mechanical design credit:** [garciamathias/OpenRoboticDog](https://github.com/garciamathias/OpenRoboticDog). The mechanical parts were 3D-printed and assembled from the upstream design without modifications. This repository contributes hardware integration, commissioning, Python control, telemetry analysis and engineering verification, not new CAD. See [ATTRIBUTION.md](ATTRIBUTION.md).
 
-> **Release scope:** Supported standing/crouching geometries, sequential and coordinated actuator motion, and unloaded leg-motion patterns. The robot is externally powered and tethered to a laptop. Self-supported stance, sitting, forward/sideways ground walking, autonomous operation and integrated battery/embedded deployment are not validated. Two fixture-supported recordings are included below.
+> **Release scope:** Supported standing/crouching geometries, sequential and coordinated actuator motion, and unloaded leg-motion patterns. The robot is externally powered and tethered to a laptop. Self-supported stance, sitting, forward/sideways ground walking, autonomous operation and integrated battery/embedded deployment are not validated. Two fixture-supported recordings are included below. The hardware integration scope is closed in [release v1.0.0](https://github.com/Prajwal-Reddy25/open_robotic_dog/releases/tag/v1.0.0).
 
 ## Demonstrations
 
@@ -15,11 +15,13 @@ A physical four-legged robot with twelve ST3215 serial-bus servos. This project 
 | Supported stand ↔ crouch geometry | Supported diagonal-pair articulation |
 |---|---|
 | [![Crouch geometry](media/images/crouch_geometry.jpg)](media/videos/stand_crouch.mp4) | [![Diagonal articulation](media/images/diagonal_motion.jpg)](media/videos/diagonal_pair_motion.mp4) |
-| [Watch video](media/videos/stand_crouch.mp4) | [Watch video](media/videos/diagonal_pair_motion.mp4) |
+| [Download MP4](https://github.com/Prajwal-Reddy25/open_robotic_dog/releases/download/v1.0.0/stand_crouch.mp4) | [Download MP4](https://github.com/Prajwal-Reddy25/open_robotic_dog/releases/download/v1.0.0/diagonal_pair_motion.mp4) |
 
 Both recordings show externally supported, unloaded motion, not ground locomotion. The original capture timing is retained; the distributed copies are compressed and muted. The videos are not timestamp-matched to specific telemetry logs. The recorded diagonal lift attempt aborted on a temperature guard; a complete fault-free diagonal hardware cycle has not been established by telemetry.
 
 ## Results and engineering evidence
+
+**12 actuators · 2 serial buses · 97 passing offline tests · 100 archived hardware runs.** The archive includes both completed and aborted trials; run counts are not a system reliability rating.
 
 | Capability | Result |
 |---|---|
@@ -71,15 +73,17 @@ All legs: hip abduction/adduction (HAA), hip flexion/extension (HFE), knee flexi
 - [Motion command reference and operating boundaries](docs/12_motion_commands.md)
 - [Diagonal-pair motion](docs/13_diagonal_gait.md)
 - [Evidence guide and manifest](evidence/README.md)
-- [Original commissioning code](commissioning/)
-- [Attribution and release checklist](ATTRIBUTION.md)
+- [Hardware-control and commissioning code](commissioning/)
+- [Design attribution and licensing](ATTRIBUTION.md)
 - [Publication review](docs/PUBLICATION_REVIEW.md)
 
 ## Reproduce the offline evidence
 
-From the repository root, with Python 3.12 recommended:
+Clone the repository, then set up a Python virtual environment (Python 3.12 recommended). The tests and previews below do not require connected hardware.
 
 ```bash
+git clone https://github.com/Prajwal-Reddy25/open_robotic_dog.git
+cd open_robotic_dog
 python -m venv .venv
 source .venv/bin/activate
 pip install -r commissioning/requirements.txt
@@ -101,4 +105,4 @@ The last two commands are offline previews without `--execute`. They do not conn
 
 The archive retains successful and aborted logs, test output and calibration measurements. No simulated trajectory is passed off as a measured result. Later test support conditions are not independently established by program flags. The recorded unsupported failure is disclosed. A separate simulation project may investigate locomotion; it is not evidence of this hardware's capabilities.
 
-See [ATTRIBUTION.md](ATTRIBUTION.md) before publishing.
+See [ATTRIBUTION.md](ATTRIBUTION.md) for mechanical design credit, dependency provenance and licensing status.
