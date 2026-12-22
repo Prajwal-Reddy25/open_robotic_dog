@@ -95,3 +95,7 @@ sync_v4_whole_stand_20261222T010602_055387Z,V4 posture,aborted,whole,5,2.356,,8,
 sync_v4_whole_stand_20261222T010702_152245Z,V4 posture,aborted,whole,5,2.957,,8,2,0,,True,121,53,,,"ID 6: voltage/temperature guard; position=2895, voltage_raw=122, temperature_raw=53, load_raw=1104, current_raw=1, status=0, torque=1"
 sync_v4_whole_stand_20261222T010717_886033Z,V4 posture,completed,whole,5,3.107,6,8,3,1,True,True,121,34,0,0,
 sync_v4_whole_stand_20261222T010742_051956Z,V4 posture,completed,whole,5,4.478,4,8,3,1,True,True,121,43,0,0,
+diagonal_lift_all_20261222T030625_669739Z,Diagonal,aborted,coordinated,3,2.193,,4,12,0,,True,121,50,,,"ID 3: voltage/temperature guard; position=2014, voltage_raw=121, temperature_raw=50, load_raw=1088, current_raw=1, status=0, torque=1"
+gait_v4_lift_fl_20261222T022546_894865Z,V4 gait,aborted,sequential,3,9.559,,6,13,5,,True,121,55,,,"ID 3: voltage/temperature guard; position=2016, voltage_raw=121, temperature_raw=55, load_raw=1096, current_raw=1, status=0, torque=1"
+sync_v4_paired_crouch_20261222T022530_772272Z,V4 posture,aborted,paired,3,3.252,,4,2,1,,True,121,48,,,ID 9: temperature 48 C could not be safely rejected: recheck not close to the cool baseline or too slow
+sync_v4_paired_stand_20261222T022518_412317Z,V4 posture,completed,paired,3,1.167,15,1,6,1,True,True,121,34,0,0,

@@ -13,3 +13,4 @@ R11,not_passed,evidence/derived/run_summary.csv,V4 demos aborted
 R12,not_passed_or_not_validated,evidence/observations.md,Unsupported fold and no ground walking
 R13,open,docs/03_electrical.md,No branch current measurements
 R14,demonstrated,evidence/telemetry_manifest.csv,Raw bytes preserved and reproducible analysis
+R15,partial,evidence/telemetry/diagonal_lift_all_20261222T030625_669739Z.jsonl.gz,Offline and qualitative evidence only; recorded abort

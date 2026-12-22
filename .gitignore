@@ -1,9 +1,28 @@
+# Virtual environments
 .venv/
 venv/
+
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+
 *.bak
 *.pre_arm_fix
+
+# Unprocessed commissioning logs
 commissioning/logs/*.jsonl
+
+# Original full-resolution recordings; publish compressed media instead
+/Crouching and standing.mp4
+/Trotting.mp4
+
+# Credentials
 .env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/

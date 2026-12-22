@@ -52,6 +52,15 @@ python commissioning/supported_gait.py demo --leg all --mode coordinated --ampli
 
 Legs: fl, fr, rl, rr, all. All-leg patterns visit FL, RR, FR, RL. Amplitudes 1–3 produce progressively larger encoder-space offsets, not measured foot heights. Modes: sequential or coordinated (up to two joints of a leg per active group, with paired posture recovery). Speed profiles: 1–6, default 3; these are profile selectors, not physical velocity units. No ground contact, balance or foot-trajectory control is implemented. Use explicit amplitude 1 for the smaller offline preview, since the V4 CLI defaults to 3.
 
+## Diagonal-pair motion — offline preview
+
+```bash
+python commissioning/diagonal_gait.py lift --pair all --amplitude 1 --speed 3
+python commissioning/diagonal_gait.py sagittal --pair all --amplitude 1 --speed 3
+```
+
+See [diagonal-pair motion](13_diagonal_gait.md). No full hardware cycle was validated in the recorded diagonal trial.
+
 ## Sitting
 
 ```bash
@@ -82,6 +91,7 @@ The same `--execute` flag switches the other V4 previews to hardware operation; 
 
 ```bash
 python tests/test_native_motion.py
+python tests/test_diagonal_gait.py
 PYTHONPATH=commissioning python -m unittest discover -s commissioning/tests -v
 python tools/analyze_evidence.py --no-plots
 ```

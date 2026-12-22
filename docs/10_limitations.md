@@ -11,7 +11,7 @@
 - Count-space intervals are conservative review candidates but not calibrated mechanical/collision boundaries.
 - External power current/protection margins and loaded duty cycle remain unqualified; no battery or Raspberry Pi deployment.
 - No synchronized camera, IMU, force sensing or full dynamic model in this physical project.
-- No video included; documentary/telemetry evidence is used without misrepresenting mechanical visibility or stability.
+- Two supported videos are included, without timestamp alignment to the logs; they do not establish loaded motion or quantified synchronization.
 - Archived tests do not all have independent proof of support; some later trials were unsupported according to the operator. Run-specific physical conditions are not known beyond user-reported representative supported tests.
 - No historic Git commit identity: source as supplied, not a complete development-history reconstruction.
 

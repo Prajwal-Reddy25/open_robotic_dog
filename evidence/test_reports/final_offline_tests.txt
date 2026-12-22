@@ -1,0 +1,129 @@
+Python 3.12.16
+test_all_preview_profiles (__main__.DiagonalTests.test_all_preview_profiles) ... ok
+test_exact_four_joint_groups (__main__.DiagonalTests.test_exact_four_joint_groups) ... ok
+test_interrupted_recovery (__main__.DiagonalTests.test_interrupted_recovery) ... ok
+test_mock_four_servos_energized (__main__.DiagonalTests.test_mock_four_servos_energized) ... ok
+test_no_lateral_or_haa_motion (__main__.DiagonalTests.test_no_lateral_or_haa_motion) ... ok
+test_thermal_fault_stops_and_releases (__main__.DiagonalTests.test_thermal_fault_stops_and_releases) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.320s
+
+OK
+test_all_demo_modes (__main__.TestMotion.test_all_demo_modes) ... ok
+test_all_plans (__main__.TestMotion.test_all_plans) ... ok
+test_ambiguous_write_replan (__main__.TestMotion.test_ambiguous_write_replan) ... ok
+test_faults_stop_and_release (__main__.TestMotion.test_faults_stop_and_release) ... ok
+test_interrupted_lateral_to_stand (__main__.TestMotion.test_interrupted_lateral_to_stand) ... ok
+test_isolated_corrupt_read (__main__.TestMotion.test_isolated_corrupt_read) ... ok
+test_isolated_temperature_glitch (__main__.TestMotion.test_isolated_temperature_glitch) ... ok
+test_launch_and_cancel (__main__.TestMotion.test_launch_and_cancel) ... ok
+test_native_single_goal_per_segment (__main__.TestMotion.test_native_single_goal_per_segment) ... ok
+test_outside_corridor_rejected (__main__.TestMotion.test_outside_corridor_rejected) ... ok
+test_posture_from_interrupted (__main__.TestMotion.test_posture_from_interrupted) ... ok
+test_speed_caps (__main__.TestMotion.test_speed_caps) ... ok
+test_temperature_guard_sustained_repeated_unreadable (__main__.TestMotion.test_temperature_guard_sustained_repeated_unreadable) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.344s
+
+OK
+test_anchor (test_analyze_wrap.WrapTests.test_anchor) ... ok
+test_decrease_wrap (test_analyze_wrap.WrapTests.test_decrease_wrap) ... ok
+test_gap (test_analyze_wrap.WrapTests.test_gap) ... ok
+test_half_turn (test_analyze_wrap.WrapTests.test_half_turn) ... ok
+test_increase_wrap (test_analyze_wrap.WrapTests.test_increase_wrap) ... ok
+test_jump (test_analyze_wrap.WrapTests.test_jump) ... ok
+test_large_true_span (test_analyze_wrap.WrapTests.test_large_true_span) ... ok
+test_low_reference_wrap (test_analyze_wrap.WrapTests.test_low_reference_wrap) ... ok
+test_near_seam_no_window (test_analyze_wrap.WrapTests.test_near_seam_no_window) ... ok
+test_normal (test_analyze_wrap.WrapTests.test_normal) ... ok
+test_run_files_and_mismatch (test_analyze_wrap.WrapTests.test_run_files_and_mismatch) ... ok
+test_wrapped (test_analyze_wrap.WrapTests.test_wrapped) ... ok
+test_config_persist (test_commission.Tests.test_config_persist) ... ok
+test_goal_auto_enable (test_commission.Tests.test_goal_auto_enable) ... ok
+test_jog_fault_cleanup (test_commission.Tests.test_jog_fault_cleanup) ... ok
+test_jog_sequence (test_commission.Tests.test_jog_sequence) ... ok
+test_jog_size (test_commission.Tests.test_jog_size) ... ok
+test_joint_limits (test_commission.Tests.test_joint_limits) ... ok
+test_mirror (test_commission.Tests.test_mirror) ... ok
+test_missing_calibration (test_commission.Tests.test_missing_calibration) ... ok
+test_preflight_fault_no_writes (test_commission.Tests.test_preflight_fault_no_writes) ... ok
+test_preflight_torque_on_no_writes (test_commission.Tests.test_preflight_torque_on_no_writes) ... ok
+test_roundtrip (test_commission.Tests.test_roundtrip) ... ok
+test_seed_position_motion_stops (test_commission.Tests.test_seed_position_motion_stops) ... ok
+test_seed_readback_mismatch_stops (test_commission.Tests.test_seed_readback_mismatch_stops) ... ok
+test_wrap_reject (test_commission.Tests.test_wrap_reject) ... ok
+test_capture_requires_torque_off (test_guided_calibration.TestGuided.test_capture_requires_torque_off) ... ok
+test_drift (test_guided_calibration.TestGuided.test_drift) ... ok
+test_export_valid (test_guided_calibration.TestGuided.test_export_valid) ... ok
+test_ids (test_guided_calibration.TestGuided.test_ids) ... ok
+test_interval_wrap (test_guided_calibration.TestGuided.test_interval_wrap) ... ok
+test_negative (test_guided_calibration.TestGuided.test_negative) ... ok
+test_noise (test_guided_calibration.TestGuided.test_noise) ... ok
+test_positive (test_guided_calibration.TestGuided.test_positive) ... ok
+test_ref_outside (test_guided_calibration.TestGuided.test_ref_outside) ... ok
+test_repeat (test_guided_calibration.TestGuided.test_repeat) ... ok
+test_too_large_margin (test_guided_calibration.TestGuided.test_too_large_margin) ... ok
+test_wrap (test_guided_calibration.TestGuided.test_wrap) ... ok
+test_bad_duration (test_pose_controller.TestMotion.test_bad_duration) ... ok
+test_bad_source_hash (test_pose_controller.TestMotion.test_bad_source_hash) ... ok
+test_disallow_overwrite (test_pose_controller.TestMotion.test_disallow_overwrite) ... ok
+test_exact_endpoints_and_bounds (test_pose_controller.TestMotion.test_exact_endpoints_and_bounds) ... ok
+test_gate_mismatched_transition (test_pose_controller.TestMotion.test_gate_mismatched_transition) ... ok
+test_gate_missing_evidence (test_pose_controller.TestMotion.test_gate_missing_evidence) ... ok
+test_gate_pending (test_pose_controller.TestMotion.test_gate_pending) ... ok
+test_high_voltage_fault_and_tracking (test_pose_controller.TestMotion.test_high_voltage_fault_and_tracking) ... ok
+test_incomplete_report (test_pose_controller.TestMotion.test_incomplete_report) ... ok
+test_invalid_target (test_pose_controller.TestMotion.test_invalid_target) ... ok
+test_missing_sit (test_pose_controller.TestMotion.test_missing_sit) ... ok
+test_reverse (test_pose_controller.TestMotion.test_reverse) ... ok
+test_signed_current_and_load (test_pose_controller.TestMotion.test_signed_current_and_load) ... ok
+test_stop_all_continues_after_error (test_pose_controller.TestMotion.test_stop_all_continues_after_error) ... ok
+test_tampered_snapshot (test_pose_controller.TestMotion.test_tampered_snapshot) ... ok
+test_valid_sit (test_pose_controller.TestMotion.test_valid_sit) ... ok
+test_12_outputs (test_quick_calibration.TestQuick.test_12_outputs) ... ok
+test_incomplete_frame (test_quick_calibration.TestQuick.test_incomplete_frame) ... ok
+test_invalid_count (test_quick_calibration.TestQuick.test_invalid_count) ... ok
+test_large_margin (test_quick_calibration.TestQuick.test_large_margin) ... ok
+test_no_enabled_torque (test_quick_calibration.TestQuick.test_no_enabled_torque) ... ok
+test_normal (test_quick_calibration.TestQuick.test_normal) ... ok
+test_not_enough_frames (test_quick_calibration.TestQuick.test_not_enough_frames) ... ok
+test_one_sided_travel (test_quick_calibration.TestQuick.test_one_sided_travel) ... ok
+test_single_outlier (test_quick_calibration.TestQuick.test_single_outlier) ... ok
+test_small_travel (test_quick_calibration.TestQuick.test_small_travel) ... ok
+test_unstable_ref (test_quick_calibration.TestQuick.test_unstable_ref) ... ok
+test_wrap (test_quick_calibration.TestQuick.test_wrap) ... ok
+test_incomplete (test_teach_poses.TeachTests.test_incomplete) ... ok
+test_invalid_frame (test_teach_poses.TeachTests.test_invalid_frame) ... ok
+test_invalid_span (test_teach_poses.TeachTests.test_invalid_span) ... ok
+test_mapping (test_teach_poses.TeachTests.test_mapping) ... ok
+test_missing_joint (test_teach_poses.TeachTests.test_missing_joint) ... ok
+test_outside_reserve (test_teach_poses.TeachTests.test_outside_reserve) ... ok
+test_relative_mismatch (test_teach_poses.TeachTests.test_relative_mismatch) ... ok
+test_return_review (test_teach_poses.TeachTests.test_return_review) ... ok
+test_review (test_teach_poses.TeachTests.test_review) ... ok
+test_unstable (test_teach_poses.TeachTests.test_unstable) ... ok
+test_valid (test_teach_poses.TeachTests.test_valid) ... ok
+test_valid_frames (test_teach_poses.TeachTests.test_valid_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 78 tests in 0.555s
+
+OK
+ID 1: 2048 -> 2037 counts; 0.000 -> -0.967 deg
+ID 1: torque enabled by verified seed write
+position_count=2037 mode_raw=0 torque_raw=1 temperature_raw=25 voltage_raw=115 current_raw=20 moving_raw=0 status_raw=0
+Jog reached target within tolerance.
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2071 counts; 0.000 -> 2.021 deg
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2071 counts; 0.000 -> 2.021 deg
+position_count=2071 mode_raw=0 torque_raw=1 temperature_raw=25 voltage_raw=115 current_raw=20 moving_raw=0 status_raw=0
+Jog reached target within tolerance.
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2037 counts; 0.000 -> -0.967 deg
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2037 counts; 0.000 -> -0.967 deg
+Selected servo torque disabled; support link until power is off.
+CRITICAL: torque-off acknowledgement failure; use physical disconnect: ['ID 2: simulated']

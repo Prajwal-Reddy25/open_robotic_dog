@@ -19,3 +19,6 @@ sync_v4_whole_stand_20261222T010417_790546Z,12,34,59,0.118262,122,4,"ID 12: volt
 sync_v4_whole_stand_20261222T010542_238779Z,6,33,53,0.093892,122,1,"ID 6: voltage/temperature guard; position=2896, voltage_raw=122, temperature_raw=53, load_raw=1108, current_raw=1, status=0, torque=1"
 sync_v4_whole_stand_20261222T010602_055387Z,6,33,53,0.10819,122,1,"ID 6: voltage/temperature guard; position=2771, voltage_raw=122, temperature_raw=53, load_raw=1096, current_raw=1, status=0, torque=1"
 sync_v4_whole_stand_20261222T010702_152245Z,6,34,53,0.092779,122,1,"ID 6: voltage/temperature guard; position=2895, voltage_raw=122, temperature_raw=53, load_raw=1104, current_raw=1, status=0, torque=1"
+diagonal_lift_all_20261222T030625_669739Z,3,34,50,0.099265,121,1,"ID 3: voltage/temperature guard; position=2014, voltage_raw=121, temperature_raw=50, load_raw=1088, current_raw=1, status=0, torque=1"
+gait_v4_lift_fl_20261222T022546_894865Z,3,33,55,0.103728,121,1,"ID 3: voltage/temperature guard; position=2016, voltage_raw=121, temperature_raw=55, load_raw=1096, current_raw=1, status=0, torque=1"
+sync_v4_paired_crouch_20261222T022530_772272Z,9,33,48,0.096953,122,0,ID 9: temperature 48 C could not be safely rejected: recheck not close to the cool baseline or too slow

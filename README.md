@@ -6,7 +6,18 @@ A physical four-legged robot with twelve ST3215 serial-bus servos. This project 
 
 **Mechanical design credit:** [garciamathias/OpenRoboticDog](https://github.com/garciamathias/OpenRoboticDog) (confirm this is the exact source of the printed parts before publishing). The builder 3D-printed and assembled the unmodified upstream mechanical design. This repository contributes hardware integration, commissioning, Python control, telemetry analysis and engineering verification, not new CAD. See [ATTRIBUTION.md](ATTRIBUTION.md).
 
-> **Release scope:** Supported standing/crouching geometries, sequential and coordinated actuator motion, and unloaded leg-motion patterns. The robot is externally powered and tethered to a laptop. Self-supported stance, sitting, forward/sideways ground walking, autonomous operation and integrated battery/embedded deployment are not validated. No demonstration video is included.
+> **Release scope:** Supported standing/crouching geometries, sequential and coordinated actuator motion, and unloaded leg-motion patterns. The robot is externally powered and tethered to a laptop. Self-supported stance, sitting, forward/sideways ground walking, autonomous operation and integrated battery/embedded deployment are not validated. Two fixture-supported recordings are included below.
+
+## Demonstrations
+
+![Assembled robot on a test fixture](media/images/assembled_robot.jpg)
+
+| Supported stand ↔ crouch geometry | Supported diagonal-pair articulation |
+|---|---|
+| [![Crouch geometry](media/images/crouch_geometry.jpg)](media/videos/stand_crouch.mp4) | [![Diagonal articulation](media/images/diagonal_motion.jpg)](media/videos/diagonal_pair_motion.mp4) |
+| [Watch video](media/videos/stand_crouch.mp4) | [Watch video](media/videos/diagonal_pair_motion.mp4) |
+
+Both recordings show externally supported, unloaded motion, not ground locomotion. The original capture timing is retained; the distributed copies are compressed and muted. The videos are not timestamp-matched to specific telemetry logs. The recorded diagonal lift attempt aborted on a temperature guard; a complete fault-free diagonal hardware cycle has not been established by telemetry.
 
 ## Results and engineering evidence
 
@@ -20,7 +31,8 @@ A physical four-legged robot with twelve ST3215 serial-bus servos. This project 
 | Streamed V3 comparison | Representative full-range standing trial: 11.941 s, maximum error 9 counts |
 | All-leg sagittal/lateral joint-space patterns (earlier controller) | Completed in supported sequential trials |
 | V4 coordinated all-leg demo | Interrupted by temperature guards; incomplete |
-| Software unit tests, V4 | 13/13 passed in original run and offline reproduction; 78/78 commissioning tests passed in reproduction |
+| Diagonal-pair articulation | Qualitatively visible in video; one archived diagonal lift attempt aborted at a thermal guard |
+| Offline software verification | 97 tests passed in final source review (78 commissioning, 13 V4, 6 diagonal); no new hardware test |
 | Unsupported standing / ground locomotion | Not achieved; legs folded after torque release in user-reported trial |
 
 ![Recorded V3 and V4 standing trajectories](evidence/plots/stand_motion.png)
@@ -57,6 +69,7 @@ All legs: hip abduction/adduction (HAA), hip flexion/extension (HFE), knee flexi
 - [Limitations and future work](docs/10_limitations.md)
 - [Project closure and portfolio](docs/11_closure.md)
 - [Motion command reference and operating boundaries](docs/12_motion_commands.md)
+- [Diagonal-pair motion](docs/13_diagonal_gait.md)
 - [Evidence guide and manifest](evidence/README.md)
 - [Original commissioning code](commissioning/)
 - [Attribution and release checklist](ATTRIBUTION.md)
@@ -72,6 +85,7 @@ source .venv/bin/activate
 pip install -r commissioning/requirements.txt
 pip install matplotlib
 python tests/test_native_motion.py
+python tests/test_diagonal_gait.py
 PYTHONPATH=commissioning python -m unittest discover -s commissioning/tests -v
 python tools/analyze_evidence.py
 python commissioning/synchronized_robot.py stand --mode whole --speed 5

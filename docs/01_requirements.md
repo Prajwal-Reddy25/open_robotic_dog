@@ -20,5 +20,6 @@ This is a hardware-actuator integration demonstrator, not a fully functional mob
 | R12 | Validate loaded locomotion, sitting, stance | Demonstrate stable ground motion and real load-bearing posture under a separate approved protocol |
 | R13 | Establish electrical power headroom | Measured branch transient and steady-state currents and component/protection rating verification |
 | R14 | Supply inspectable evidence | Original logs and test reports, checksums, plots, and reproducible analysis |
+| R15 | Demonstrate diagonal-pair coordination | Offline exact group checks; supported observable articulation and complete fault-free recorded cycle for full acceptance |
 
-The achieved scope includes R01–R02 and R04–R10 with qualifications, R14. R03, R11–R13 are open, not waived or claimed complete. See the [traceability matrix](08_traceability.md).
+The achieved scope includes R01–R02 and R04–R10 with qualifications, R14. R15 is partial (offline and qualitative evidence, logged abort). R03, R11–R13 are open, not waived or claimed complete. See the [traceability matrix](08_traceability.md).
