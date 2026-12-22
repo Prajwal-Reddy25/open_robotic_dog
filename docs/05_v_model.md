@@ -25,6 +25,7 @@ flowchart LR
 | Paired/group motion | Coordinated group logs; temperature and communication interruptions |
 | V3 recovery | Live start in reviewed corridor, bounded read retries, improved recovery |
 | V4 native motion | Native goals with speed/acceleration, offline unit tests and observed hardware trials |
+| Diagonal-pair extension | Grouping tests and supported video; one recorded hardware abort |
 | Closure | Publish both completed and aborted runs, no ground-walking claim |
 
 Changes were driven by observations: manual repeatability difficulties → continuous sweep; wrap → reduced intervals; sit rejection → crouch scope; goal write affecting torque → seed verification; excessive interruption from transport errors → bounded recovery; stepwise motion → native servo profiles; abrupt temperature samples → limited independent rechecks for eligible readings only. Genuine/uncertain fault states remain abort conditions. Later V4 full gait tests remained incomplete.

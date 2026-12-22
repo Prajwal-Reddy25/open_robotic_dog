@@ -18,5 +18,6 @@ See [traceability.csv](traceability.csv) for the machine-readable matrix and [ve
 | R12 load-bearing stance/sit/walk | Not passed / not validated | Unsupported fold observation, sit rejections |
 | R13 electrical qualification | Open | No measured branch current/protection evidence |
 | R14 reproducible archive | Demonstrated | Hash manifest, raw logs, offline analysis and reports |
+| R15 diagonal-pair coordination | Partial | Six offline tests; supported video; logged diagonal run aborted |
 
 “Demonstrated” does not signify formal production acceptance. Current firmware, power, fixture and mechanical configuration may differ from historical runs.

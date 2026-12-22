@@ -1,8 +1,8 @@
 # 07 — Experimental results
 
-All 96 hardware-run JSONL records delivered by the user are included as gzip-compressed originals and verified against uncompressed SHA-256 digests. The analysis categorizes program-recorded outcomes, not independent safety/locomotion validation.
+All 100 hardware-run JSONL records delivered by the user are included as gzip-compressed originals and verified against uncompressed SHA-256 digests. The analysis categorizes program-recorded outcomes, not independent safety/locomotion validation.
 
-The archive contains 55 completed, 40 aborted and 1 other (a recorded out-of-tolerance result). V4 posture: 21 completed and 12 aborted; V4 gait: 3 completed and 4 aborted. Two V4 posture completions contain no recorded native-goal event. These are counts of recorded program outcomes, not a standardized reliability experiment.
+The archive contains 56 completed, 43 aborted and 1 other (a recorded out-of-tolerance result). V4 posture: 22 completed and 13 aborted; V4 gait: 3 completed and 5 aborted; diagonal lift: one aborted. Two V4 posture completions contain no recorded native-goal event. These are counts of recorded program outcomes, not a standardized reliability experiment.
 
 ![Recorded outcomes](../evidence/plots/run_outcomes.png)
 
@@ -27,6 +27,10 @@ The V3 and V4 selected standing trials begin near the taught crouch and end near
 ![Final encoder errors](../evidence/plots/stand_error.png)
 
 The native standing trial has a maximum error of 6 counts (~0.527° encoder-equivalent), zero recorded communication errors and zero accepted isolated temperature anomalies. The corresponding selected V3 standing trial has a maximum of 9 counts (~0.791°). No encoder accuracy, joint backlash or foot placement uncertainty is implied by these numbers.
+
+## Final archive additions
+
+Four additional raw logs from the final submitted directory were archived losslessly. The near-target paired stand completed (max error 15 counts); the paired crouch, single-leg lift and diagonal lift aborted on temperature guards. The diagonal run issued four native goals (IDs 2, 3, 11, 12) before ID 3 reported temperature 50 and the controller aborted; a subsequent torque-off verification event exists. No second-pair completion or full successful diagonal cycle is established by that log. The videos show supported articulation but are not matched to the logs.
 
 ## Reproduce
 

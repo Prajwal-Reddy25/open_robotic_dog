@@ -51,7 +51,7 @@ def main(no_plots=False):
         last=next((r for r in reversed(rows) if r.get("event") in ("final_result","aborted")),rows[-1])
         outcomes=Counter(r.get("event") for r in rows)
         result="aborted" if outcomes["aborted"] else "completed" if (last.get("within_tolerance") is True or (last.get("event")=="final_result" and "within_tolerance" not in last and isinstance(last.get("max_error"),int) and last["max_error"]<=16 and last.get("all_torque_off") is True)) else "other"
-        family=("V4 posture" if run.startswith("sync_v4") else "V4 gait" if run.startswith("gait_v4") else "Earlier")
+        family=("V4 posture" if run.startswith("sync_v4") else "V4 gait" if run.startswith("gait_v4") else "Diagonal" if run.startswith("diagonal_") else "Earlier")
         goals=outcomes["native_goal"]+outcomes["setpoints"]+outcomes["travel_command"]
         feedback=[r for r in rows if r.get("event")=="feedback"]
         errors=last.get("errors",[])
@@ -118,7 +118,7 @@ def main(no_plots=False):
     fig,ax=plt.subplots(figsize=(8,4));ts=[seconds(t0,r) for r in fb]
     ax.plot(ts,[r["temperature_raw"] for r in fb],marker="o",ms=3,color="#bd5347");ax.axhline(45,ls="--",color="#6f7880",label="Software threshold 45")
     ax.set(xlabel="Seconds from first of last 25 ID 5 samples",ylabel="Reported temperature (raw)",title="V4 demo interruption: ID 5 telemetry");ax.legend();save(fig,"temperature_event")
-    fig,ax=plt.subplots(figsize=(8,4));families=["Earlier","V4 posture","V4 gait"];bottom=[0]*3
+    fig,ax=plt.subplots(figsize=(8,4));families=["Earlier","V4 posture","V4 gait","Diagonal"];bottom=[0]*len(families)
     for status,color in [("completed","#277f80"),("aborted","#c97058"),("other","#a6acb5")]:
         values=[counts[(f,status)] for f in families];ax.bar(families,values,bottom=bottom,label=status,color=color)
         for i,v in enumerate(values):

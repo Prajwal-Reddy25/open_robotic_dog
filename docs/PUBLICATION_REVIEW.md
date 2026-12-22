@@ -1,21 +1,17 @@
-# Publication readiness review
+# Publication readiness review — final submitted source
 
-Review scope: supplied hardware-release ZIP and current controller command-line previews. No new hardware test, no actual GitHub publication.
+Scope: final uploaded working directory; no Git history supplied. No new powered tests and no publication performed.
 
 | Item | Result |
 |---|---|
-| Archive integrity | PASS; ZIP and 96 raw telemetry hashes verified |
-| Offline tests | 13 V4 + 78 commissioning tests previously reproduced; original reports retained |
-| Offline posture modes | PASS, six stand/crouch combinations at profile 3 |
-| Offline gait previews | PASS, four actions × two modes at amplitude 1/profile 3 |
-| Sit | BLOCKED, archived candidate rejected |
-| Attribution | Likely upstream source linked; builder must confirm exact source |
-| Mechanical originality | Unmodified upstream design; no CAD authorship or redistribution |
-| Relative Markdown links | Checked on release contents |
-| Privacy | Limited automated scan found no typical key/token patterns or personal home-directory/email strings. Manual privacy/rights review still needed. |
-| Public push | Not performed |
-| License | No code license chosen; author decision needed |
-| Video | Deliberately excluded |
-| Performance/limitations | Recorded endpoint evidence, no claims of independently supported ground locomotion or qualified power |
+| Offline source tests | PASS: 78 commissioning, 13 native, 6 diagonal (97 total) |
+| Raw evidence | PASS: 100 verified lossless log hashes; 56 completed, 43 aborted, 1 other |
+| Diagonal hardware | PARTIAL: four native goals recorded followed by temperature guard abort; qualitative supported footage only |
+| Videos | Compressed/muted copies; original timing retained; no ground-locomotion claim |
+| Mechanical design | Unmodified upstream design; builder to confirm exact upstream source |
+| Power and thermal | OPEN: peak current and temperature anomalies unresolved |
+| Unsupported motion/sitting | Not validated |
+| Code license | Author decision pending; no invented license |
+| Git history/privacy | Owner must review local history and public media rights before push |
 
-No core controller code or original evidence was altered for publication. The changes from the previous package affect documentation only. Retained older commissioning guides are explicitly marked historical.
+The controller implementation is preserved exactly as supplied. Changes are to documentation, raw-evidence archival and offline analysis, and presentation media. The code is not safety-rated.

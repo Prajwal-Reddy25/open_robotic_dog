@@ -7,7 +7,7 @@
 - **Operator observations:** qualitative reports without a matched telemetry record.
 - **Unperformed:** load-bearing stance and walking, external power-capacity and thermal qualification.
 
-The original V4 native-motion test report contains 13 passing tests (0.558 s), from the user’s Python 3.12.3 environment. See [original report](../evidence/test_reports/native_motion_test.txt). On the packaging host, all 13 native-motion tests and all 78 commissioning tests passed; the posture and gait offline previews also passed. Synthetic fault messages in the commissioning test output are intentional mock-test scenarios, not additional hardware experiments. The historical V3 test is preserved outside the active test directory because V4 changed the implementation.
+The original V4 native-motion test report contains 13 passing tests (0.558 s), from the user’s Python 3.12.3 environment. See [original report](../evidence/test_reports/native_motion_test.txt). On the packaging host, all 13 native-motion tests and all 78 commissioning tests passed; the posture and gait offline previews also passed. Synthetic fault messages in the commissioning test output are intentional mock-test scenarios, not additional hardware experiments. The final submitted source passed an additional re-run of 78 commissioning, 13 V4 and 6 diagonal tests (97 total). The [final test report](../evidence/test_reports/final_offline_tests.txt) records this run. The historical V3 test is preserved outside the active test directory because V4 changed the implementation.
 
 | Test | Result basis |
 |---|---|
@@ -20,6 +20,7 @@ The original V4 native-motion test report contains 13 passing tests (0.558 s), f
 | Sequential lift/sagittal/lateral/demo | Selected successful supported runs; no foot-contact validation |
 | Native profiles | V4 representative full standing transition; native endpoint commands recorded |
 | Fault handling | Native-motion mock tests; historical communication and thermal stops |
+| Diagonal-pair motion | Offline tests passed; visual supported articulation; recorded hardware trial aborted at temperature guard |
 | Loaded validation | NOT PASSED: user observation of collapse after torque release |
 | Sit | REVIEW: rejected candidate poses |
 | V4 full coordinated demo | NOT PASSED: all four recorded V4 demos aborted |

@@ -14,14 +14,14 @@
 - Hardware: ST3215 servo motors and Bus Servo Adapter (A) V1.1. Vendor resources are linked in the commissioning documentation; vendor materials are not redistributed.
 - Python dependencies: pyserial, ftservo-python-sdk and Matplotlib for optional plotting. These dependencies are installed separately; their code is not vendored here.
 - The upstream design's stated license does not automatically license the independently developed software in this repository. No repository license has been assigned by this package. Review code provenance and choose a license yourself, if desired.
-- No simulation assets, stock photographs, upstream illustrations or videos are included.
+- The two builder-supplied videos and frame captures depict the physical supported prototype. No simulation assets, stock photographs or upstream illustrations are included.
 
 ## Before publishing
 
 - [ ] Confirm the upstream URL matches the exact source of the printed parts (record a revision/date if known).
 - [ ] Review rights to publish your software and evidence, and decide whether to add a code license.
-- [ ] Review telemetry and filenames for personal information; no video is required.
+- [ ] Review telemetry, filenames and video imagery for personal information and publication rights.
 - [ ] Keep the supported-prototype title and scope/limitations.
 - [ ] Run the offline analysis and tests; inspect the reports and plots.
-- [ ] Initialize Git and review the exact tracked file list before committing.
+- [ ] Preserve the existing Git repository and review the exact staged file list and history before publishing.
 - [ ] Do not merge a separate simulation project as physical locomotion evidence.
