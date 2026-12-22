@@ -378,7 +378,14 @@ def groups(mode):
     if mode == "sequential":
         return [(s,) for s in IDS]
     if mode == "paired":
-        return [(s,s+6) for s in range(1,7)]
+        return [
+        (1, 10),  # FL + RR HAA
+        (2, 11),  # FL + RR HFE
+        (3, 12),  # FL + RR KFE
+        (4, 7),   # FR + RL HAA
+        (5, 8),   # FR + RL HFE
+        (6, 9),   # FR + RL KFE
+        ]
     if mode == "whole":
         # Never accidentally add HAA holding torque to the eight-axis group.
         return [(1,7),(4,10),tuple(s for s in IDS if s not in HAA)]
