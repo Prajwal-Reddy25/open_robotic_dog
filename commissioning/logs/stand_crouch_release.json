@@ -1,0 +1,39 @@
+{
+  "type": "supported_motion_release",
+  "identity": {
+    "wrap_sha256": "1576ac2206cd94614562cf5b995740a6a71877c3ba7ffe4d23e27280c284c6eb",
+    "pose_report_sha256": "78adddf20719c6e02f6f6a71da4e3752a0875445beb116d0b6fc9128c8f17bef",
+    "sit_sha256": null,
+    "from": "stand",
+    "to": "crouch",
+    "duration": 30.0,
+    "frequency": 10
+  },
+  "reviewed_by": "",
+  "evidence": {
+    "all_12_individual_bidirectional_tests_passed": {
+      "verified": false,
+      "record": ""
+    },
+    "external_current_monitoring_and_hardware_protection_verified": {
+      "verified": false,
+      "record": ""
+    },
+    "power_branch_peak_current_and_wiring_verified": {
+      "verified": false,
+      "record": ""
+    },
+    "physical_disconnect_tested": {
+      "verified": false,
+      "record": ""
+    },
+    "supported_start_goal_and_continuous_path_reviewed": {
+      "verified": false,
+      "record": ""
+    },
+    "current_feedback_and_servo_register_map_verified": {
+      "verified": false,
+      "record": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+label,run,family,result,mode,speed,duration_s,max_error_counts,command_events,phase_completions,group_completions,reported_torque_off,torque_off_verified_event,min_voltage_raw,max_temp_raw,communication_errors,recoveries,reason
+sequential_crouch,sequential_crouch_20261221T223300_977020Z,Earlier,completed,supported_sequential_one_active_servo,,47.027,7,8,0,0,True,False,120,25,,,
+sequential_stand,sequential_stand_20261221T223353_848235Z,Earlier,completed,supported_sequential_one_active_servo,,46.776,6,8,0,0,True,False,120,26,,,
+paired_crouch,sync_paired_crouch_20261221T230544_556163Z,Earlier,completed,paired,,124.175,11,1200,0,4,True,False,121,33,,,
+lift_fl,gait_lift_fl_20261221T234115_237085Z,Earlier,completed,sequential,,27.822,6,240,2,4,True,False,121,33,,,
+sagittal_all,gait_sagittal_all_20261221T234233_461342Z,Earlier,completed,sequential,,183.603,6,1550,20,28,True,False,120,34,,,
+lateral_all,gait_lateral_all_20261221T234602_640263Z,Earlier,completed,sequential,,179.922,10,1520,20,28,True,False,120,34,,,
+demo_all,gait_demo_all_20261221T234926_682193Z,Earlier,completed,sequential,,255.702,10,2150,32,40,True,False,120,41,,,
+v3_paired_crouch,sync_v3_paired_crouch_20261222T002351_954037Z,Earlier,completed,paired,3,44.257,11,400,6,4,True,True,120,35,1,0,
+v3_paired_stand,sync_v3_paired_stand_20261222T002437_829935Z,Earlier,completed,paired,3,44.049,9,400,6,4,True,True,120,34,0,0,
+v3_whole_crouch,sync_v3_whole_crouch_20261222T002535_553887Z,Earlier,completed,whole,3,12.023,11,100,3,1,True,True,121,36,0,0,
+v3_whole_stand,sync_v3_whole_stand_20261222T002549_497855Z,Earlier,completed,whole,3,11.941,9,100,3,1,True,True,121,34,0,0,
+v4_whole_crouch_near,sync_v4_whole_crouch_20261222T004829_780955Z,V4 posture,completed,whole,5,2.429,9,8,3,1,True,True,121,35,0,0,
+v4_whole_stand,sync_v4_whole_stand_20261222T004834_357727Z,V4 posture,completed,whole,5,4.534,6,8,3,1,True,True,121,43,0,0,
+v4_demo_abort,gait_v4_demo_all_20261222T004923_860772Z,V4 gait,aborted,coordinated,5,33.282,,22,22,16,,True,121,55,,,"ID 5: voltage/temperature guard; position=3279, voltage_raw=121, temperature_raw=55, load_raw=1092, current_raw=2, status=0, torque=1"

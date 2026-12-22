@@ -1,0 +1,7 @@
+Supported target: stand; mode=whole; speed=5
+Target: [2086, 1147, 1890, 3636, 3276, 3109, 3214, 1400, 325, 1211, 342, 3183]
+Fresh live pose automatically used inside the reviewed recovery corridor.
+Group (1, 7): ~0.0 s + acceleration/settle; speed caps {1: 80, 7: 240}
+Group (4, 10): ~0.0 s + acceleration/settle; speed caps {10: 240}
+Group (2, 3, 5, 6, 8, 9, 11, 12): ~2.4 s + acceleration/settle; speed caps {2: 113, 3: 240, 5: 88, 6: 206, 8: 120, 9: 222, 11: 117, 12: 240}
+Offline preview only; no hardware commands.

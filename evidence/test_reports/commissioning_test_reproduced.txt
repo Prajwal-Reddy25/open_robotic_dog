@@ -1,0 +1,21 @@
+..............................................................................
+----------------------------------------------------------------------
+Ran 78 tests in 0.041s
+
+OK
+ID 1: 2048 -> 2037 counts; 0.000 -> -0.967 deg
+ID 1: torque enabled by verified seed write
+position_count=2037 mode_raw=0 torque_raw=1 temperature_raw=25 voltage_raw=115 current_raw=20 moving_raw=0 status_raw=0
+Jog reached target within tolerance.
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2071 counts; 0.000 -> 2.021 deg
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2071 counts; 0.000 -> 2.021 deg
+position_count=2071 mode_raw=0 torque_raw=1 temperature_raw=25 voltage_raw=115 current_raw=20 moving_raw=0 status_raw=0
+Jog reached target within tolerance.
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2037 counts; 0.000 -> -0.967 deg
+Selected servo torque disabled; support link until power is off.
+ID 1: 2048 -> 2037 counts; 0.000 -> -0.967 deg
+Selected servo torque disabled; support link until power is off.
+CRITICAL: torque-off acknowledgement failure; use physical disconnect: ['ID 2: simulated']

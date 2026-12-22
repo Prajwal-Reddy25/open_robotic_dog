@@ -1,0 +1,2 @@
+pyserial
+ftservo-python-sdk

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "joints": {
+    "1": {
+      "name": "fl_haa",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "2": {
+      "name": "fl_hfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "3": {
+      "name": "fl_kfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "4": {
+      "name": "fr_haa",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "5": {
+      "name": "fr_hfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "6": {
+      "name": "fr_kfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "7": {
+      "name": "rl_haa",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "8": {
+      "name": "rl_hfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "9": {
+      "name": "rl_kfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "10": {
+      "name": "rr_haa",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "11": {
+      "name": "rr_hfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "12": {
+      "name": "rr_kfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    }
+  }
+}

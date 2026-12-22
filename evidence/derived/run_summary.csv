@@ -1,0 +1,97 @@
+run,family,result,mode,speed,duration_s,max_error_counts,command_events,phase_completions,group_completions,reported_torque_off,torque_off_verified_event,min_voltage_raw,max_temp_raw,communication_errors,recoveries,reason
+gait_demo_all_20261221T234926_682193Z,Earlier,completed,sequential,,255.702,10,2150,32,40,True,False,120,41,,,
+gait_demo_all_20261221T235424_993573Z,Earlier,aborted,coordinated,,187.811,,1558,28,28,,False,121,86,,,"ID 7: voltage/temperature guard; mode=0, status=0, torque=1, position=3204, voltage_raw=122, temperature_raw=86"
+gait_lateral_all_20261221T234602_640263Z,Earlier,completed,sequential,,179.922,10,1520,20,28,True,False,120,34,,,
+gait_lift_fl_20261221T234115_237085Z,Earlier,completed,sequential,,27.822,6,240,2,4,True,False,121,33,,,
+gait_sagittal_all_20261221T234233_461342Z,Earlier,completed,sequential,,183.603,6,1550,20,28,True,False,120,34,,,
+gait_v3_demo_all_20261222T002928_970413Z,Earlier,aborted,sequential,3,121.946,,1029,35,23,,True,121,47,,,"ID 5: voltage/temperature guard; position=3402, voltage_raw=121, temperature_raw=47, load_raw=1080, current_raw=1, status=0, torque=1"
+gait_v3_demo_all_20261222T003214_489773Z,Earlier,aborted,coordinated,3,166.472,,1410,34,30,,True,120,47,,,"ID 7: voltage/temperature guard; position=3225, voltage_raw=122, temperature_raw=47, load_raw=1092, current_raw=2, status=0, torque=1"
+gait_v3_lift_fl_20261222T002640_602655Z,Earlier,completed,sequential,3,29.062,9,249,16,4,True,True,121,34,0,0,
+gait_v3_lift_fl_20261222T002750_101607Z,Earlier,completed,sequential,3,29.111,9,249,16,4,True,True,121,34,0,0,
+gait_v3_lift_fl_20261222T002853_973807Z,Earlier,completed,sequential,3,29.282,9,249,16,4,True,True,121,35,0,0,
+gait_v4_demo_all_20261222T004923_860772Z,V4 gait,aborted,coordinated,5,33.282,,22,22,16,,True,121,55,,,"ID 5: voltage/temperature guard; position=3279, voltage_raw=121, temperature_raw=55, load_raw=1092, current_raw=2, status=0, torque=1"
+gait_v4_demo_all_20261222T005049_163456Z,V4 gait,aborted,coordinated,5,44.613,,28,28,22,,True,120,101,,,"ID 4: voltage/temperature guard; position=3548, voltage_raw=122, temperature_raw=101, load_raw=1120, current_raw=2, status=0, torque=1"
+gait_v4_demo_all_20261222T005141_757946Z,V4 gait,aborted,coordinated,5,10.645,,6,8,4,,True,121,56,,,"ID 2: voltage/temperature guard; position=1094, voltage_raw=121, temperature_raw=56, load_raw=1104, current_raw=1, status=0, torque=1"
+gait_v4_demo_all_20261222T005209_781542Z,V4 gait,aborted,coordinated,5,6.873,,4,6,2,,True,121,61,,,"ID 3: voltage/temperature guard; position=2352, voltage_raw=121, temperature_raw=61, load_raw=1100, current_raw=0, status=0, torque=1"
+gait_v4_lift_fl_20261222T004721_981795Z,V4 gait,completed,sequential,4,12.352,14,4,16,4,True,True,121,48,0,0,
+gait_v4_lift_fl_20261222T005250_547427Z,V4 gait,completed,sequential,4,12.177,6,4,16,4,True,True,121,40,0,0,
+gait_v4_lift_fl_20261222T010110_273268Z,V4 gait,completed,sequential,4,12.032,6,4,16,4,True,True,120,44,0,0,
+sequential_crouch_20261221T172336_685219Z,Earlier,aborted,supported_sequential_one_active_servo,,0.166,,0,0,0,,False,121,32,,,"ID 2: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172425_629807Z,Earlier,aborted,supported_sequential_one_active_servo,,27.691,,0,0,0,,False,120,33,,,"ID 9: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172503_122228Z,Earlier,aborted,supported_sequential_one_active_servo,,8.142,,0,0,0,,False,121,33,,,"ID 12: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172516_325555Z,Earlier,aborted,supported_sequential_one_active_servo,,0.586,,0,0,0,,False,121,32,,,"ID 12: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172607_977357Z,Earlier,aborted,supported_sequential_one_active_servo,,4.818,,0,0,0,,False,121,32,,,"ID 12: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172628_256071Z,Earlier,completed,supported_sequential_one_active_servo,,6.916,6,0,0,0,True,False,121,32,,,
+sequential_crouch_20261221T172814_746859Z,Earlier,aborted,supported_sequential_one_active_servo,,4.192,,0,0,0,,False,121,32,,,"ID 3: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172831_342066Z,Earlier,aborted,supported_sequential_one_active_servo,,0.181,,0,0,0,,False,121,32,,,"ID 3: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172835_964236Z,Earlier,aborted,supported_sequential_one_active_servo,,18.465,,0,0,0,,False,121,43,,,"ID 8: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172900_855053Z,Earlier,aborted,supported_sequential_one_active_servo,,4.588,,0,0,0,,False,121,32,,,"ID 9: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172909_869391Z,Earlier,aborted,supported_sequential_one_active_servo,,0.421,,0,0,0,,False,121,32,,,"ID 9: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172913_094248Z,Earlier,aborted,supported_sequential_one_active_servo,,11.967,,0,0,0,,False,121,33,,,"ID 12: position mode, torque, or fault status unexpected"
+sequential_crouch_20261221T172927_521049Z,Earlier,completed,supported_sequential_one_active_servo,,9.023,7,0,0,0,True,False,121,33,,,
+sequential_crouch_20261221T223300_977020Z,Earlier,completed,supported_sequential_one_active_servo,,47.027,7,8,0,0,True,False,120,25,,,
+sequential_crouch_20261221T224220_415630Z,Earlier,completed,supported_sequential_one_active_servo,,46.388,9,8,0,0,True,False,121,29,,,
+sequential_crouch_20261221T224535_652998Z,Earlier,aborted,supported_sequential_one_active_servo,,13.076,,3,0,0,,False,121,46,,,"ID 5: voltage/temperature guard; mode=0, torque=1, status=0, position=3353, voltage_raw=121, temp=46, current_raw=2, load_raw=1088"
+sequential_crouch_20261221T224601_996314Z,Earlier,other,supported_sequential_one_active_servo,,33.702,173,6,0,0,True,False,121,30,,,
+sequential_crouch_20261221T225242_897949Z,Earlier,completed,supported_sequential_one_active_servo,,20.846,11,4,0,0,True,False,121,32,,,
+sequential_stand_20261221T172651_417656Z,Earlier,aborted,supported_sequential_one_active_servo,,12.158,,0,0,0,,False,121,33,,,"ID 5: position mode, torque, or fault status unexpected"
+sequential_stand_20261221T172718_326316Z,Earlier,aborted,supported_sequential_one_active_servo,,26.319,,0,0,0,,False,121,33,,,"ID 12: position mode, torque, or fault status unexpected"
+sequential_stand_20261221T172749_801501Z,Earlier,aborted,supported_sequential_one_active_servo,,0.568,,0,0,0,,False,121,33,,,"ID 12: position mode, torque, or fault status unexpected"
+sequential_stand_20261221T172753_415224Z,Earlier,completed,supported_sequential_one_active_servo,,9.108,6,0,0,0,True,False,121,32,,,
+sequential_stand_20261221T172941_569237Z,Earlier,aborted,supported_sequential_one_active_servo,,15.448,,0,0,0,,False,121,33,,,"ID 6: position mode, torque, or fault status unexpected"
+sequential_stand_20261221T172959_988037Z,Earlier,completed,supported_sequential_one_active_servo,,31.469,6,0,0,0,True,False,121,33,,,
+sequential_stand_20261221T223353_848235Z,Earlier,completed,supported_sequential_one_active_servo,,46.776,6,8,0,0,True,False,120,26,,,
+sequential_stand_20261221T224328_082086Z,Earlier,completed,supported_sequential_one_active_servo,,45.932,6,8,0,0,True,False,121,30,,,
+sequential_stand_20261221T224708_446445Z,Earlier,completed,supported_sequential_one_active_servo,,50.785,6,9,0,0,True,False,121,31,,,
+sequential_stand_20261221T225315_641482Z,Earlier,completed,supported_sequential_one_active_servo,,46.64,6,8,0,0,True,False,121,32,,,
+sequential_stand_20261221T225833_907520Z,Earlier,completed,supported_sequential_one_active_servo,,46.54,5,8,0,0,True,False,121,32,,,
+sequential_stand_20261221T230502_403323Z,Earlier,completed,supported_sequential_one_active_servo,,29.264,5,6,0,0,True,False,120,33,,,
+sequential_stand_20261221T233254_768003Z,Earlier,aborted,supported_sequential_one_active_servo,,25.733,,4,0,0,,False,120,34,,,"read ID 11, addr 42: communication=-6, servo_error=0"
+sequential_stand_20261221T234000_711514Z,Earlier,completed,supported_sequential_one_active_servo,,13.073,6,2,0,0,True,False,120,34,,,
+sync_paired_crouch_20261221T224848_677968Z,Earlier,aborted,paired,,75.988,,737,0,2,,False,120,74,,,"ID 5: voltage/temperature guard; mode=0, status=0, torque=1, position=3361"
+sync_paired_crouch_20261221T225411_619472Z,Earlier,completed,paired,,123.945,11,1200,0,4,True,False,120,32,,,
+sync_paired_crouch_20261221T230115_242703Z,Earlier,aborted,paired,,78.91,,764,0,2,,False,120,61,,,"ID 5: voltage/temperature guard; mode=0, status=0, torque=1, position=3396, voltage_raw=121, temperature_raw=61"
+sync_paired_crouch_20261221T230544_556163Z,Earlier,completed,paired,,124.175,11,1200,0,4,True,False,121,33,,,
+sync_paired_stand_20261221T233144_066000Z,Earlier,aborted,paired,,31.115,,300,0,1,,False,121,34,,,"read ID 9, addr 42: communication=-7, servo_error=0"
+sync_v3_paired_crouch_20261222T002253_858061Z,Earlier,aborted,paired,3,15.89,,146,2,1,,True,121,56,,,"ID 3: voltage/temperature guard; position=2118, voltage_raw=121, temperature_raw=56, load_raw=1080, current_raw=0, status=0, torque=1"
+sync_v3_paired_crouch_20261222T002351_954037Z,Earlier,completed,paired,3,44.257,11,400,6,4,True,True,120,35,1,0,
+sync_v3_paired_stand_20261222T002010_597958Z,Earlier,completed,paired,3,22.017,9,200,6,2,True,True,121,34,0,0,
+sync_v3_paired_stand_20261222T002227_703105Z,Earlier,completed,paired,3,0.916,9,0,6,0,True,True,121,34,0,0,
+sync_v3_paired_stand_20261222T002240_441320Z,Earlier,completed,paired,3,0.606,9,0,6,0,True,True,121,34,0,0,
+sync_v3_paired_stand_20261222T002312_278700Z,Earlier,completed,paired,3,22.195,9,200,6,2,True,True,121,35,0,0,
+sync_v3_paired_stand_20261222T002437_829935Z,Earlier,completed,paired,3,44.049,9,400,6,4,True,True,120,34,0,0,
+sync_v3_whole_crouch_20261222T002535_553887Z,Earlier,completed,whole,3,12.023,11,100,3,1,True,True,121,36,0,0,
+sync_v3_whole_stand_20261222T002549_497855Z,Earlier,completed,whole,3,11.941,9,100,3,1,True,True,121,34,0,0,
+sync_v4_paired_stand_20261222T004713_365445Z,V4 posture,completed,paired,4,5.964,14,2,6,2,True,True,121,48,0,0,
+sync_v4_paired_stand_20261222T005243_445232Z,V4 posture,completed,paired,4,5.609,6,2,6,2,True,True,121,34,0,0,
+sync_v4_paired_stand_20261222T010107_878623Z,V4 posture,completed,paired,4,0.622,6,0,6,0,True,True,121,34,0,0,
+sync_v4_whole_crouch_20261222T004743_442108Z,V4 posture,aborted,whole,5,2.164,,9,2,1,,True,121,50,,,"ID 9: voltage/temperature guard; position=358, voltage_raw=122, temperature_raw=50, load_raw=1100, current_raw=1, status=0, torque=1"
+sync_v4_whole_crouch_20261222T004759_540707Z,V4 posture,completed,whole,5,4.643,9,8,3,1,True,True,121,46,0,0,
+sync_v4_whole_crouch_20261222T004829_780955Z,V4 posture,completed,whole,5,2.429,9,8,3,1,True,True,121,35,0,0,
+sync_v4_whole_crouch_20261222T005310_720010Z,V4 posture,completed,whole,5,4.418,9,8,3,1,True,True,121,48,0,0,
+sync_v4_whole_crouch_20261222T010129_828897Z,V4 posture,completed,whole,5,4.376,9,8,3,1,True,True,121,43,0,0,
+sync_v4_whole_crouch_20261222T010208_352677Z,V4 posture,aborted,whole,5,4.32,,8,2,0,,True,121,46,,,ID 8: raw following/fixture error exceeds 16
+sync_v4_whole_crouch_20261222T010231_439261Z,V4 posture,aborted,whole,5,4.13,,8,2,0,,True,121,34,,,ID 8: native motion not progressing
+sync_v4_whole_crouch_20261222T010332_036228Z,V4 posture,completed,whole,5,2.751,6,5,3,1,True,True,121,48,0,0,
+sync_v4_whole_crouch_20261222T010347_055217Z,V4 posture,completed,whole,5,2.612,7,8,3,1,True,True,121,34,0,0,
+sync_v4_whole_crouch_20261222T010409_858597Z,V4 posture,aborted,whole,5,4.261,,8,2,0,,True,121,46,,,ID 8: raw following/fixture error exceeds 16
+sync_v4_whole_crouch_20261222T010537_356053Z,V4 posture,completed,whole,5,3.45,7,8,3,1,True,True,121,43,0,0,
+sync_v4_whole_crouch_20261222T010555_662057Z,V4 posture,completed,whole,5,3.339,7,8,3,1,True,True,121,48,0,0,
+sync_v4_whole_crouch_20261222T010630_152983Z,V4 posture,completed,whole,5,3.066,7,8,3,1,True,True,121,46,0,0,
+sync_v4_whole_crouch_20261222T010700_235093Z,V4 posture,completed,whole,5,0.43,7,0,3,0,True,True,121,34,0,0,
+sync_v4_whole_crouch_20261222T010714_684760Z,V4 posture,aborted,whole,5,1.982,,8,2,0,,True,121,51,,,"ID 9: voltage/temperature guard; position=595, voltage_raw=122, temperature_raw=51, load_raw=1100, current_raw=0, status=0, torque=1"
+sync_v4_whole_crouch_20261222T010736_483036Z,V4 posture,completed,whole,5,4.472,7,8,3,1,True,True,121,34,0,0,
+sync_v4_whole_stand_20261222T004747_524380Z,V4 posture,completed,whole,5,2.162,5,8,3,1,True,True,121,34,0,0,
+sync_v4_whole_stand_20261222T004806_948872Z,V4 posture,aborted,whole,5,1.975,,8,2,0,,True,121,50,,,"ID 6: voltage/temperature guard; position=2709, voltage_raw=122, temperature_raw=50, load_raw=1092, current_raw=0, status=0, torque=1"
+sync_v4_whole_stand_20261222T004834_357727Z,V4 posture,completed,whole,5,4.534,6,8,3,1,True,True,121,43,0,0,
+sync_v4_whole_stand_20261222T005316_807291Z,V4 posture,completed,whole,5,4.181,6,8,3,1,True,True,121,48,0,0,
+sync_v4_whole_stand_20261222T010135_557757Z,V4 posture,completed,whole,5,4.377,6,8,3,1,True,True,121,47,0,0,
+sync_v4_whole_stand_20261222T010215_165702Z,V4 posture,aborted,whole,5,2.776,,8,2,0,,True,121,52,,,"ID 6: voltage/temperature guard; position=2871, voltage_raw=122, temperature_raw=52, load_raw=1132, current_raw=3, status=0, torque=1"
+sync_v4_whole_stand_20261222T010336_659187Z,V4 posture,aborted,whole,5,1.9,,8,2,0,,True,121,45,,,"ID 6: temperature 45 C could not be safely rejected: ID 6: voltage/temperature guard; position=2689, voltage_raw=122, temperature_raw=46, load_raw=1104, current_raw=1, status=0, torque=1"
+sync_v4_whole_stand_20261222T010351_576724Z,V4 posture,completed,whole,5,4.275,6,8,3,1,True,True,121,44,0,0,
+sync_v4_whole_stand_20261222T010417_790546Z,V4 posture,aborted,whole,5,1.62,,8,2,0,,True,121,59,,,"ID 12: voltage/temperature guard; position=2637, voltage_raw=122, temperature_raw=59, load_raw=1152, current_raw=4, status=0, torque=1"
+sync_v4_whole_stand_20261222T010542_238779Z,V4 posture,aborted,whole,5,2.717,,8,2,0,,True,121,53,,,"ID 6: voltage/temperature guard; position=2896, voltage_raw=122, temperature_raw=53, load_raw=1108, current_raw=1, status=0, torque=1"
+sync_v4_whole_stand_20261222T010602_055387Z,V4 posture,aborted,whole,5,2.356,,8,2,0,,True,121,53,,,"ID 6: voltage/temperature guard; position=2771, voltage_raw=122, temperature_raw=53, load_raw=1096, current_raw=1, status=0, torque=1"
+sync_v4_whole_stand_20261222T010702_152245Z,V4 posture,aborted,whole,5,2.957,,8,2,0,,True,121,53,,,"ID 6: voltage/temperature guard; position=2895, voltage_raw=122, temperature_raw=53, load_raw=1104, current_raw=1, status=0, torque=1"
+sync_v4_whole_stand_20261222T010717_886033Z,V4 posture,completed,whole,5,3.107,6,8,3,1,True,True,121,34,0,0,
+sync_v4_whole_stand_20261222T010742_051956Z,V4 posture,completed,whole,5,4.478,4,8,3,1,True,True,121,43,0,0,

@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.bak
+*.pre_arm_fix
+commissioning/logs/*.jsonl
+.env

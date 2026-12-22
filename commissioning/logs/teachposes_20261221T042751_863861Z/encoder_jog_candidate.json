@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "joints": {
+    "1": {
+      "name": "fl_haa",
+      "bus": "A",
+      "reference_count": 2086,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 1205,
+      "safe_max_count": 2601,
+      "calibrated_utc": "2026-12-21T04:54:18.388718+00:00"
+    },
+    "2": {
+      "name": "fl_hfe",
+      "bus": "A",
+      "reference_count": 1147,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 372,
+      "safe_max_count": 1874,
+      "calibrated_utc": "2026-12-21T04:54:18.388773+00:00"
+    },
+    "3": {
+      "name": "fl_kfe",
+      "bus": "A",
+      "reference_count": 1890,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 1288,
+      "safe_max_count": 2717,
+      "calibrated_utc": "2026-12-21T04:54:18.388793+00:00"
+    },
+    "4": {
+      "name": "fr_haa",
+      "bus": "A",
+      "reference_count": 3636,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 3000,
+      "safe_max_count": 4015,
+      "calibrated_utc": "2026-12-21T04:54:18.388803+00:00"
+    },
+    "5": {
+      "name": "fr_hfe",
+      "bus": "A",
+      "reference_count": 3276,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 2484,
+      "safe_max_count": 3864,
+      "calibrated_utc": "2026-12-21T04:54:18.388811+00:00"
+    },
+    "6": {
+      "name": "fr_kfe",
+      "bus": "A",
+      "reference_count": 3109,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 2263,
+      "safe_max_count": 4003,
+      "calibrated_utc": "2026-12-21T04:54:18.388819+00:00"
+    },
+    "7": {
+      "name": "rl_haa",
+      "bus": "B",
+      "reference_count": 3214,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 2661,
+      "safe_max_count": 4015,
+      "calibrated_utc": "2026-12-21T04:54:18.388826+00:00"
+    },
+    "8": {
+      "name": "rl_hfe",
+      "bus": "B",
+      "reference_count": 1400,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 695,
+      "safe_max_count": 1972,
+      "calibrated_utc": "2026-12-21T04:54:18.388834+00:00"
+    },
+    "9": {
+      "name": "rl_kfe",
+      "bus": "B",
+      "reference_count": 325,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 80,
+      "safe_max_count": 1222,
+      "calibrated_utc": "2026-12-21T04:54:18.388841+00:00"
+    },
+    "10": {
+      "name": "rr_haa",
+      "bus": "B",
+      "reference_count": 1211,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 360,
+      "safe_max_count": 1889,
+      "calibrated_utc": "2026-12-21T04:54:18.388851+00:00"
+    },
+    "11": {
+      "name": "rr_hfe",
+      "bus": "B",
+      "reference_count": 342,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 80,
+      "safe_max_count": 1170,
+      "calibrated_utc": "2026-12-21T04:54:18.388862+00:00"
+    },
+    "12": {
+      "name": "rr_kfe",
+      "bus": "B",
+      "reference_count": 3183,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 2404,
+      "safe_max_count": 4015,
+      "calibrated_utc": "2026-12-21T04:54:18.388871+00:00"
+    }
+  },
+  "note": "Temporary encoder-relative configuration. Individual supported servo tests only. Not calibrated to URDF joint angles."
+}

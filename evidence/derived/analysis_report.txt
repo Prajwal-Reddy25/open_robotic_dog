@@ -1,0 +1,17 @@
+Verified raw log hashes: 96
+Outcomes: {('Earlier', 'completed'): 31, ('Earlier', 'aborted'): 24, ('V4 gait', 'aborted'): 4, ('V4 gait', 'completed'): 3, ('Earlier', 'other'): 1, ('V4 posture', 'completed'): 21, ('V4 posture', 'aborted'): 12}
+V4 completed without recorded native goal: ['sync_v4_paired_stand_20261222T010107_878623Z', 'sync_v4_whole_crouch_20261222T010700_235093Z']
+sequential_crouch completed 7 47.027 8
+sequential_stand completed 6 46.776 8
+paired_crouch completed 11 124.175 1200
+lift_fl completed 6 27.822 240
+sagittal_all completed 6 183.603 1550
+lateral_all completed 10 179.922 1520
+demo_all completed 10 255.702 2150
+v3_paired_crouch completed 11 44.257 400
+v3_paired_stand completed 9 44.049 400
+v3_whole_crouch completed 11 12.023 100
+v3_whole_stand completed 9 11.941 100
+v4_whole_crouch_near completed 9 2.429 8
+v4_whole_stand completed 6 4.534 8
+v4_demo_abort aborted  33.282 22

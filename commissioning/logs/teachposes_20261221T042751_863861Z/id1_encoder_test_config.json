@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "joints": {
+    "1": {
+      "name": "fl_haa",
+      "bus": "A",
+      "reference_count": 2086,
+      "reference_deg": 0.0,
+      "direction": 1,
+      "safe_min_count": 1205,
+      "safe_max_count": 2601,
+      "calibrated_utc": "2026-12-21T04:51:11.764561+00:00"
+    },
+    "2": {
+      "name": "fl_hfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "3": {
+      "name": "fl_kfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "4": {
+      "name": "fr_haa",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "5": {
+      "name": "fr_hfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "6": {
+      "name": "fr_kfe",
+      "bus": "A",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "7": {
+      "name": "rl_haa",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "8": {
+      "name": "rl_hfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "9": {
+      "name": "rl_kfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "10": {
+      "name": "rr_haa",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "11": {
+      "name": "rr_hfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    },
+    "12": {
+      "name": "rr_kfe",
+      "bus": "B",
+      "reference_count": null,
+      "reference_deg": null,
+      "direction": null,
+      "safe_min_count": null,
+      "safe_max_count": null,
+      "calibrated_utc": null
+    }
+  },
+  "note": "Temporary encoder-relative ID 1 test configuration. Not calibrated to URDF joint angles."
+}

@@ -1,0 +1,18 @@
+test_all_demo_modes (__main__.TestMotion.test_all_demo_modes) ... ok
+test_all_plans (__main__.TestMotion.test_all_plans) ... ok
+test_ambiguous_write_replan (__main__.TestMotion.test_ambiguous_write_replan) ... ok
+test_faults_stop_and_release (__main__.TestMotion.test_faults_stop_and_release) ... ok
+test_interrupted_lateral_to_stand (__main__.TestMotion.test_interrupted_lateral_to_stand) ... ok
+test_isolated_corrupt_read (__main__.TestMotion.test_isolated_corrupt_read) ... ok
+test_isolated_temperature_glitch (__main__.TestMotion.test_isolated_temperature_glitch) ... ok
+test_launch_and_cancel (__main__.TestMotion.test_launch_and_cancel) ... ok
+test_native_single_goal_per_segment (__main__.TestMotion.test_native_single_goal_per_segment) ... ok
+test_outside_corridor_rejected (__main__.TestMotion.test_outside_corridor_rejected) ... ok
+test_posture_from_interrupted (__main__.TestMotion.test_posture_from_interrupted) ... ok
+test_speed_caps (__main__.TestMotion.test_speed_caps) ... ok
+test_temperature_guard_sustained_repeated_unreadable (__main__.TestMotion.test_temperature_guard_sustained_repeated_unreadable) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.953s
+
+OK

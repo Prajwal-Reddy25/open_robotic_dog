@@ -1,0 +1,15 @@
+id,status,evidence,qualification
+R01,demonstrated,commissioning/logs/teachposes_20261221T042751_863861Z/pose_report.json,Model responses and IDs
+R02,demonstrated,commissioning/logs/quickcal_20261221T034341_274986Z/wrap_analysis.json,Review only
+R03,open,commissioning/logs/teachposes_20261221T042751_863861Z/pose_report.json,Standing return REVIEW and no model frame calibration
+R04,demonstrated_candidate,commissioning/logs/teachposes_20261221T042751_863861Z/pose_report.json,Stand and crouch snapshots
+R05,demonstrated,commissioning/logs/stand_crouch_30s.csv,Count bounds only
+R06,demonstrated,evidence/telemetry/sequential_stand_20261221T223353_848235Z.jsonl.gz,Supported geometry
+R07,demonstrated,evidence/telemetry/sync_v4_whole_stand_20261222T004834_357727Z.jsonl.gz,Representative sampled endpoint
+R08,demonstrated_earlier_version,evidence/telemetry/gait_demo_all_20261221T234926_682193Z.jsonl.gz,Joint-space patterns not ground walking
+R09,demonstrated,evidence/telemetry/sync_v4_whole_stand_20261222T004834_357727Z.jsonl.gz,Native end goals
+R10,partial,evidence/test_reports/native_motion_test.txt,Mock tests not safety certification
+R11,not_passed,evidence/derived/run_summary.csv,V4 demos aborted
+R12,not_passed_or_not_validated,evidence/observations.md,Unsupported fold and no ground walking
+R13,open,docs/03_electrical.md,No branch current measurements
+R14,demonstrated,evidence/telemetry_manifest.csv,Raw bytes preserved and reproducible analysis

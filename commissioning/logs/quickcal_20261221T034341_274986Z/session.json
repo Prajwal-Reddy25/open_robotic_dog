@@ -1,0 +1,24 @@
+{
+  "state": "ACQUISITION_COMPLETE",
+  "utc": "2026-12-21T03:43:41.275407+00:00",
+  "a": "/dev/ttyACM0",
+  "b": "/dev/ttyACM1",
+  "baud": 1000000,
+  "model_numbers": {
+    "1": 777,
+    "2": 777,
+    "3": 777,
+    "4": 777,
+    "5": 777,
+    "6": 777,
+    "7": 777,
+    "8": 777,
+    "9": 777,
+    "10": 777,
+    "11": 777,
+    "12": 777
+  },
+  "margin": 40,
+  "note": "acquisition only; power/support/physical safety not established by code",
+  "candidate_count": 5
+}

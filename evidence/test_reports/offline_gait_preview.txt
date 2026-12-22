@@ -1,0 +1,36 @@
+Supported demo; legs=fl,rr,fr,rl; mode=sequential; amplitude=3; speed=5
+NEW candidate amplitudes: review mechanical clearance for the entire path.
+Physical foot lift/direction not established; raw encoder-space targets.
+FL flex                 1:2086 2:900 3:2415
+FL sagittal_A           1:2086 2:1147 3:2415
+FL sagittal_B           1:2086 2:872 3:2415
+FL flex_center          1:2086 2:900 3:2415
+FL lateral_plus_count   1:2206 2:900 3:2415
+FL lateral_minus_count  1:1966 2:900 3:2415
+FL flex_center          1:2086 2:900 3:2415
+FL return_stand         1:2086 2:1147 3:1890
+RR flex                 10:1211 11:598 12:2657
+RR sagittal_A           10:1211 11:342 12:2657
+RR sagittal_B           10:1211 11:626 12:2657
+RR flex_center          10:1211 11:598 12:2657
+RR lateral_plus_count   10:1331 11:598 12:2657
+RR lateral_minus_count  10:1091 11:598 12:2657
+RR flex_center          10:1211 11:598 12:2657
+RR return_stand         10:1211 11:342 12:3183
+FR flex                 4:3636 5:3470 6:2658
+FR sagittal_A           4:3636 5:3276 6:2658
+FR sagittal_B           4:3636 5:3491 6:2658
+FR flex_center          4:3636 5:3470 6:2658
+FR lateral_plus_count   4:3756 5:3470 6:2658
+FR lateral_minus_count  4:3516 5:3470 6:2658
+FR flex_center          4:3636 5:3470 6:2658
+FR return_stand         4:3636 5:3276 6:3109
+RL flex                 7:3214 8:1136 9:812
+RL sagittal_A           7:3214 8:1400 9:812
+RL sagittal_B           7:3214 8:1107 9:812
+RL flex_center          7:3214 8:1136 9:812
+RL lateral_plus_count   7:3334 8:1136 9:812
+RL lateral_minus_count  7:3094 8:1136 9:812
+RL flex_center          7:3214 8:1136 9:812
+RL return_stand         7:3214 8:1400 9:325
+Offline target and trajectory checks passed; no hardware commands.
